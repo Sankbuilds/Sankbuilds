@@ -90,8 +90,7 @@ Real-time weather application using OpenWeatherMap API with dynamic weather upda
 
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Sankbuilds&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Sankbuilds&layout=compact&theme=tokyonight)
-
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Sankbuilds&layout=compact&theme=tokyonight&langs_count=8)
 # ⚡ Fun Fact
 
 I enjoy creating modern UI designs, deploying real-world projects, and combining AI with web development 🚀
