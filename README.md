@@ -88,11 +88,9 @@ Real-time weather application using OpenWeatherMap API with dynamic weather upda
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sankbuilds&show_icons=true&theme=tokyonight" height="180"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sankbuilds&layout=compact&theme=tokyonight" height="180"/>
-</p>
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Sankbuilds&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Sankbuilds&layout=compact&theme=tokyonight)
 
 # ⚡ Fun Fact
 
